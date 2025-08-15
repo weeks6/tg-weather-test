@@ -1,0 +1,23 @@
+{
+	"name": "weeks6/tg-weather-test",
+	"type": "project",
+	"autoload": {
+		"psr-4": {
+			"App\\": "src/"
+		},
+		"files": [
+			"src/api/available_locations.php",
+			"src/api/request.php",
+			"src/api/weather.php",
+			"src/api/format_weather_message.php"
+		]
+	},
+	"authors": [
+		{
+			"name": "weeks6"
+		}
+	],
+	"require": {
+		"longman/telegram-bot": "^0.64.0"
+	}
+}
