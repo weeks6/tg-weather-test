@@ -17,3 +17,6 @@
 Перейдите по url на set.php, чтобы установить вебхук
 
 5. Опционально можно снять вебхук вызовом файла unset.php
+
+### Результат работы
+<img width="400" height="685" alt="image" src="https://github.com/user-attachments/assets/07ba68c9-369b-4284-80ff-86cebe9ba824" />
